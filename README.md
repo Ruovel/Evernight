@@ -1,5 +1,5 @@
 # Evernight
-Created by Troy Cole
+Created by Ruovel
 
 ## Project Description
 Welcome to Evernight. The premise of this game takes place in a forest. You play as a traveler who left their home in search of answers within a dark forest.
@@ -38,4 +38,4 @@ Every sprite within Evernight has been created by me through the use of Piskel, 
 The sprites fire, fireAnimated, gate, gate2, gate3, lantern, lostL, lostR, note, sign1, sign2, tree, wanderL, wanderR, wolfL, wolfL2, wolfR, wolfR2, key, and star have been created through Piskel. The cabin sprite was created through both Piskel and Paint 3D. The rustedKey sprite was created through both Piskel and Pinetools.
 
 # GitHub
-The GitHub page for this game can be found at https://github.com/Korra-os/Evernight
+The GitHub page for this game can be found at https://github.com/Ruovel/Evernight
